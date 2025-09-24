@@ -1,0 +1,1 @@
+Data source: Paw, Yew Chai; Ang, Yun Mei, Elisa (2023). Battery Cycle Life Assessment Dataset for Transporter Drone. Singapore Institute of Technology. Dataset. https://doi.org/10.25447/sit.21301188.v1
